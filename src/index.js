@@ -10,6 +10,18 @@ root.render(
     <App />
   </React.StrictMode>
 );
+// const express = require("express");
+// const app = express();
+
+// app.use(express.json());
+
+// app.get("/", (req, res) => {
+//   res.send("Backend is running");
+// });
+
+// app.listen(3001, () => {
+//   console.log("Server running on port 3001");
+// });
 
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))
